@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // AWS Amplify SSR support (required for Next.js App Router)
+  output: 'standalone',
 };
 
 export default nextConfig;
